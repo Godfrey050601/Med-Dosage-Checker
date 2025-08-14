@@ -1,3 +1,4 @@
+
 # Medicine Recommendation & Dosage Checker
 
 > **Education & demo only — not medical advice. Always consult a licensed professional.**
@@ -74,3 +75,7 @@ python app.py
 ## Disclaimer
 This repository is **not** a medical device and provides no clinical guidance.
 Do not use to diagnose, treat, or make medical decisions.
+=======
+# Med-Dosage-Checker
+Medicine Recommendation &amp; Dosage Checker (education/demo only) :Flask app with offline CSVs + optional OpenFDA/WHO integration.
+>>>>>>> da9c81ec9049e5b1f21c8595845cf0d5d675148a
