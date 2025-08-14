@@ -1,0 +1,85 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row">
+  <div class="col-lg-7">
+    <div class="card shadow-sm mb-3">
+      <div class="card-body">
+        <h5 class="card-title">Recommendations for "{{ condition }}"</h5>
+        {% if recommendations %}
+          <ul class="list-group">
+            {% for r in recommendations %}
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                {{ r.med_name }}
+                <span class="badge bg-secondary">ATC: {{ r.atc_code }}</span>
+              </li>
+            {% endfor %}
+          </ul>
+        {% else %}
+          <p>No recommendations found for this condition.</p>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="card shadow-sm mb-3">
+      <div class="card-body">
+        <h5 class="card-title">Dosage Guidance (Adults)</h5>
+        {% if dosages %}
+          <div class="table-responsive">
+            <table class="table table-striped">
+              <thead>
+                <tr>
+                  <th>Medicine</th>
+                  <th>Form</th>
+                  <th>Range</th>
+                  <th>Frequency</th>
+                  <th>Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for d in dosages %}
+                  <tr>
+                    <td>{{ d.med_name }}</td>
+                    <td>{{ d.form }}</td>
+                    <td>{{ d.adult_min_dose }}–{{ d.adult_max_dose }} {{ d.strength_unit }}</td>
+                    <td>{{ d.frequency }}</td>
+                    <td>{{ d.notes }}</td>
+                  </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+        {% else %}
+          <p>No dosage info found.</p>
+        {% endif %}
+        <small class="text-muted">Sources are approximate/educational. Always refer to official labeling and local guidelines.</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-lg-5">
+    <div class="card shadow-sm mb-3">
+      <div class="card-body">
+        <h5 class="card-title">Interaction Warnings</h5>
+        {% if interactions %}
+          <ul class="list-group">
+            {% for it in interactions %}
+              <li class="list-group-item">
+                <strong>{{ it.pair }}</strong><br>
+                <span class="badge bg-danger">{{ it.severity }}</span>
+                <div>{{ it.description }}</div>
+              </li>
+            {% endfor %}
+          </ul>
+        {% else %}
+          <p>No interactions found among provided medicines (limited offline database).</p>
+        {% endif %}
+        {% if current_meds %}
+          <p class="mt-2"><strong>Your current meds:</strong> {{ ', '.join(current_meds) }}</p>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+
+<a class="btn btn-outline-secondary" href="{{ url_for('index') }}">Back</a>
+{% endblock %}

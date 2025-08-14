@@ -1,0 +1,10 @@
+condition,med_name,atc_code
+Hypertension,Lisinopril,C09AA03
+Hypertension,Amlodipine,C08CA01
+Hypertension,Hydrochlorothiazide,C03AA03
+Type 2 Diabetes,Metformin,A10BA02
+Type 2 Diabetes,Glimepiride,A10BB12
+Pain (mild),Paracetamol,N02BE01
+Pain (mild),Ibuprofen,M01AE01
+Bacterial Infection,Amoxicillin,J01CA04
+Asthma,Salbutamol,R03AC02

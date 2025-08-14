@@ -1,0 +1,6 @@
+med_a,med_b,severity,description
+Ibuprofen,Lisinopril,Moderate,NSAIDs may reduce antihypertensive effect of ACE inhibitors.
+Paracetamol,Warfarin,Moderate,May enhance anticoagulant effect; monitor INR.
+Ibuprofen,Warfarin,Major,Increased bleeding risk; avoid combination.
+Amlodipine,Simvastatin,Moderate,May increase simvastatin levels; dose limit may apply.
+Metformin,Alcohol,Moderate,Alcohol increases risk of lactic acidosis; avoid excessive use.

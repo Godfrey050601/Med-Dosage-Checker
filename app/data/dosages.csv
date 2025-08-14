@@ -1,0 +1,10 @@
+med_name,form,strength_unit,adult_min_dose,adult_max_dose,frequency,notes,source
+Lisinopril,tablet,mg,10.0,40,once daily,Education-only; consult clinician.,ATC/DDD (approx)
+Amlodipine,tablet,mg,5.0,10,once daily,Education-only; consult clinician.,ATC/DDD (approx)
+Hydrochlorothiazide,tablet,mg,12.5,25,once daily,Education-only; consult clinician.,ATC/DDD (approx)
+Metformin,tablet,mg/day,500.0,2000,divided doses,Take with meals.,ATC/DDD (approx)
+Glimepiride,tablet,mg,1.0,8,once daily,Hypoglycemia risk.,ATC/DDD (approx)
+Paracetamol,tablet,mg per dose,500.0,1000,every 4–6 hours (max 4 g/day),Avoid exceeding 4 g/day.,Label (approx)
+Ibuprofen,tablet,mg per dose,200.0,400,every 6–8 hours (max 1200 mg OTC),GI risk.,Label (approx)
+Amoxicillin,capsule,mg,500.0,875,every 8–12 hours,Follow local guidelines.,Label (approx)
+Salbutamol,inhaler,puffs,1.0,2,every 4–6 hours as needed,Do not exceed label.,Label (approx)
